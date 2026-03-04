@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ศูนย์กลางพาร์ทเนอร์</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Our Partners</h1>
+            <div class="hero-divider"></div>
+        </div>
+    </header>
+
+    <!-- Tab Navigation -->
+    <div class="tab-nav">
+        <div class="container">
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="partners">พันธมิตร</button>
+                <button class="tab-btn" data-tab="proposals">โครงการเสนอขาย</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab: Partners -->
+    <main class="tab-content active" id="tab-partners">
+        <div class="companies-section">
+            <div class="container">
+                <h2 class="section-title">บริษัทพาร์ทเนอร์ทั้งหมด</h2>
+                <p class="section-desc">เลือกบริษัทที่สนใจเพื่อดูรายละเอียดเพิ่มเติม</p>
+
+            <div class="companies-grid">
+
+                <!-- Company 1: Hype Travel -->
+                <a href="https://www.figma.com/proto/PRWbtmC7oijHWmeyrZtMs6/ERP-UI?node-id=0-1&t=s8rqwGLoCUq03bOT-1" target="_blank" class="company-card" id="hype-travel">
+                    <div class="card-image-wrapper hype-travel-bg">
+                        <img src="assets/hype-travel-logo.png" alt="Hype Travel Logo" class="card-logo">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Hype Travel</h3>
+                        <p class="card-desc">บริษัทแนะนำสถานที่ท่องเที่ยว</p>
+                    </div>
+                </a>
+
+                <!-- Company 2: PPTravel -->
+                <a href="https://www.figma.com/proto/RRS2aggTZHdbw8gO97iWeX/POS?node-id=0-1&t=AbO6uVp7HLGn03LG-1" target="_blank" class="company-card" id="pp-travel">
+                    <div class="card-image-wrapper pptravel-bg">
+                        <img src="assets/pptravel-logo.png" alt="PPTravel Logo" class="card-logo">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">PP Travel</h3>
+                        <p class="card-desc">บริษัทจองที่พัก</p>
+                    </div>
+                </a>
+
+                <!-- Company 3: Minicabit -->
+                <a href="https://www.figma.com/proto/ds38HKPjrFgPZnFcuRK1yW/Minicabit-Interface?node-id=0-1&t=kjU2PmyvRGqEROb1-1" target="_blank" class="company-card" id="minicabit">
+                    <div class="card-image-wrapper minicabit-bg">
+                        <img src="assets/minicabit-logo.jpg" alt="Minicabit Logo" class="card-logo">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Minicabit</h3>
+                        <p class="card-desc">บริษัทให้บริการรถเช่า</p>
+                    </div>
+                </a>
+
+                <!-- Company 4: Cafe -->
+                <a href="https://coffee-pos-nine.vercel.app/" target="_blank" class="company-card" id="coffee-house">
+                    <div class="card-image-wrapper coffee-bg">
+                        <img src="assets/coffee-logo.jpg" alt="Coffee House Logo" class="card-logo">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Cafe</h3>
+                        <p class="card-desc">ร้านคาเฟ่</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <!-- Tab: Proposals -->
+    <section class="tab-content" id="tab-proposals">
+        <div class="proposals-section">
+            <div class="container">
+                <h2 class="section-title">โครงการเสนอขาย</h2>
+                <p class="section-desc">รายการโครงการที่เสนอขายให้กับลูกค้า</p>
+
+                <!-- Trip Card -->
+                <div class="proposal-card" id="trip-kanchanaburi">
+                    <div class="proposal-header">
+                        <div class="proposal-badge">ทริปสัมมนา</div>
+                        <h3 class="proposal-title">ทริปสัมมนา กาญจนบุรี</h3>
+                        <p class="proposal-meta">3 วัน 2 คืน &nbsp;|&nbsp; 20 ท่าน &nbsp;|&nbsp; งบประมาณ 80,000 บาท</p>
+                    </div>
+
+                    <div class="proposal-body">
+
+                        <!-- Accommodation -->
+                        <div class="proposal-block">
+                            <h4 class="block-title">ที่พัก — Kanokan Hotel</h4>
+                            <p class="block-text">โรงแรมระดับ 3 ดาว ตั้งอยู่ใจกลางเมืองกาญจนบุรี ต.ปากแพรก อ.เมือง จ.กาญจนบุรี มีสระว่ายน้ำ และห้องพักแบบโมเดิร์น อยู่ใกล้สถานที่ท่องเที่ยว</p>
+                            <div class="info-chips">
+                                <span class="chip">ห้อง Superior / Deluxe</span>
+                                <span class="chip">พักห้องละ 2 ท่าน</span>
+                                <span class="chip">10 ห้อง</span>
+                            </div>
+                            <div class="block-details">
+                                <p><strong>ห้องประชุม:</strong> ห้องอุดมสิน (Udomsin) รองรับ 30–80 ท่าน พร้อมไมโครโฟน ลำโพง โปรเจกเตอร์ เวที</p>
+                            </div>
+                        </div>
+
+                        <!-- Attractions -->
+                        <div class="proposal-block">
+                            <h4 class="block-title">สถานที่ท่องเที่ยว</h4>
+                            <div class="attraction-grid">
+                                <div class="attraction-item">
+                                    <span class="attraction-icon">🌉</span>
+                                    <span>สะพานข้ามแม่น้ำแคว</span>
+                                </div>
+                                <div class="attraction-item">
+                                    <span class="attraction-icon">🌤️</span>
+                                    <span>Kanchanaburi Skywalk</span>
+                                </div>
+                                <div class="attraction-item">
+                                    <span class="attraction-icon">🛕</span>
+                                    <span>วัดถ้ำเสือ</span>
+                                </div>
+                                <div class="attraction-item">
+                                    <span class="attraction-icon">🏛️</span>
+                                    <span>JEATH War Museum</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Schedule -->
+                        <div class="proposal-block">
+                            <h4 class="block-title">ตารางการเดินทาง</h4>
+                            <div class="schedule-timeline">
+                                <div class="schedule-day">
+                                    <div class="day-label">วันที่ 1</div>
+                                    <div class="day-tag">วันประชุม</div>
+                                    <ul class="day-list">
+                                        <li>ออกเดินทางจากกรุงเทพฯ ไปกาญจนบุรี โดยรถตู้</li>
+                                        <li>เช็คอินโรงแรม Kanokan Hotel</li>
+                                        <li>รับประทานอาหารกลางวัน</li>
+                                        <li>ช่วงบ่าย: สัมมนา/ประชุมครึ่งวัน</li>
+                                        <li>ช่วงเย็น: รับประทานอาหารเย็น + พักผ่อน</li>
+                                    </ul>
+                                </div>
+                                <div class="schedule-day">
+                                    <div class="day-label">วันที่ 2</div>
+                                    <div class="day-tag tag-fun">วันเที่ยว</div>
+                                    <ul class="day-list">
+                                        <li>ทานอาหารเช้าที่โรงแรม</li>
+                                        <li>ช่วงสาย: วัดถ้ำเสือ ไหว้พระ</li>
+                                        <li>กลับเข้าเมือง: สะพานข้ามแม่น้ำแคว</li>
+                                        <li>ต่อด้วย Skywalk กาญจนบุรี</li>
+                                        <li>บ่ายแก่/เย็น: JEATH War Museum</li>
+                                        <li>อาหารเย็นที่ Keeree Tara Riverside (คีรีธารา) ร้านดังริมแม่น้ำแควใหญ่</li>
+                                    </ul>
+                                </div>
+                                <div class="schedule-day">
+                                    <div class="day-label">วันที่ 3</div>
+                                    <div class="day-tag tag-return">วันกลับ</div>
+                                    <ul class="day-list">
+                                        <li>ทานอาหารเช้าที่โรงแรม</li>
+                                        <li>เช็กเอาต์</li>
+                                        <li>ซื้อของฝาก / แวะจุดถ่ายรูปในเมือง</li>
+                                        <li>เดินทางกลับกรุงเทพฯ</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Budget -->
+                        <div class="proposal-block">
+                            <h4 class="block-title">สรุปค่าใช้จ่าย</h4>
+                            <div class="budget-table">
+                                <div class="budget-row">
+                                    <span class="budget-label">ค่าโรงแรม + ห้องประชุม (3 วัน 2 คืน, 20 คน)</span>
+                                    <span class="budget-amount">25,500 บาท</span>
+                                </div>
+                                <div class="budget-row">
+                                    <span class="budget-label">ค่าสถานที่ท่องเที่ยวทั้ง 3 วัน</span>
+                                    <span class="budget-amount">17,000 บาท</span>
+                                </div>
+                                <div class="budget-row">
+                                    <span class="budget-label">ค่ารถตู้ 2 คัน (3 วัน)</span>
+                                    <span class="budget-amount">18,000 บาท</span>
+                                </div>
+                                <div class="budget-row budget-total">
+                                    <span class="budget-label">รวมทั้งหมด</span>
+                                    <span class="budget-amount">60,500 บาท</span>
+                                </div>
+                                <div class="budget-row budget-remaining">
+                                    <span class="budget-label">คงเหลือจากงบ 80,000 บาท</span>
+                                    <span class="budget-amount">19,500 บาท</span>
+                                </div>
+                            </div>
+
+                            <!-- Budget Breakdown Detail -->
+                            <details class="budget-details">
+                                <summary>ดูรายละเอียดค่าใช้จ่ายแต่ละวัน</summary>
+                                <div class="budget-detail-content">
+                                    <h5>ค่าที่พัก</h5>
+                                    <ul>
+                                        <li>ห้องพัก 10 ห้อง × 2 คืน ≈ 22,000 บาท (เฉลี่ย 2,200 บาท/คน)</li>
+                                        <li>ห้องประชุมครึ่งวัน ≈ 3,500 บาท/วัน</li>
+                                    </ul>
+                                    <h5>วันที่ 1</h5>
+                                    <ul>
+                                        <li>อาหารกลางวัน 20 คน × 100 บาท = 2,000 บาท</li>
+                                    </ul>
+                                    <h5>วันที่ 2</h5>
+                                    <ul>
+                                        <li>Kanchanaburi Skywalk 20 คน × 60 บาท = 1,200 บาท</li>
+                                        <li>JEATH War Museum 20 คน × 30 บาท = 600 บาท</li>
+                                        <li>อาหารกลางวัน 20 คน × 100 บาท = 2,000 บาท</li>
+                                        <li>อาหารเย็น Keeree Tara 20 คน × 400 บาท = 8,000 บาท</li>
+                                        <li>รวมวันที่ 2 = 11,800 บาท</li>
+                                    </ul>
+                                    <h5>วันที่ 3</h5>
+                                    <ul>
+                                        <li>ค่าเบ็ดเตล็ด / ของว่าง / น้ำดื่ม ≈ 3,200 บาท</li>
+                                    </ul>
+                                    <h5>ค่าเดินทาง</h5>
+                                    <ul>
+                                        <li>รถตู้ 2 คัน × 3 วัน × 3,000 บาท/วัน = 18,000 บาท</li>
+                                    </ul>
+                                </div>
+                            </details>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Partner Center</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab switching
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.tab;
+
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                tabContents.forEach(tc => tc.classList.remove('active'));
+                document.getElementById('tab-' + target).classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
